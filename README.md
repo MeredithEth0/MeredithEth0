@@ -6,7 +6,7 @@ By day I work hands-on with hardware diagnostics, reliability, and infrastructur
 
 ## What I'm working on
 
-* **[ROOK]([https://github.com](https://github.com/MeredithEth0/ROOK))**: a Windows diagnostics and reporting tool that transforms Reliability Monitor, SRUM, and battery health data into clear, actionable HTML reports—helping technicians turn symptoms into evidence. Built with Rust and Tauri.
+* **[ROOK](https://github.com/MeredithEth0/ROOK)**: a Windows diagnostics and reporting tool that transforms Reliability Monitor, SRUM, and battery health data into clear, actionable HTML reports—helping technicians turn symptoms into evidence. Built with Rust and Tauri.
 * **[Jackdaw](https://github.com/MeredithEth0/Jackdaw)**: a free, self-contained Windows desktop app for downloading and converting video/audio from 1000+ sites. Built with Tauri, yt-dlp, and ffmpeg.
 
 ## Skills & tools
